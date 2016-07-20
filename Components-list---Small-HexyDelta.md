@@ -10,5 +10,10 @@
     * M5x25 - 6
     * M5 nuts - at least 6
 
+* Frame
+    * Shelving Track 
+        * http://www.homedepot.com/p/ClosetMaid-ShelfTrack-30-in-x-1-in-White-Track-Bracket-2801/100028761
+        * Adjust the dimensions in inc/configuration.scad if you want to use other track designs.
+
 # Helpful tools
 * Soldering Iron (for heat-setting nuts into plastic)
