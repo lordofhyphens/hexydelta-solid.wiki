@@ -1,4 +1,4 @@
-#Components List
+#Components List - ~180mm diameter print bed.
 * Heatbed/plate 
     * https://www.amazon.com/gp/product/B019CUYCDY
     * https://www.amazon.com/gp/product/B019D3VZYE
