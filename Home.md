@@ -1,3 +1,3 @@
 Welcome to the hexydelta-solid wiki!
 
-It is a spot to keep assembly notes, etc.
+It is a spot to keep assembly notes, etc. This is definitely a work in progress as I get my own built and worked out. 
