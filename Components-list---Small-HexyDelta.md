@@ -6,7 +6,7 @@
     * https://www.amazon.com/gp/product/B00JNMC3K6
 * Fasteners
     * Wood Screws
-    * M5x15 - 36
+    * M5x20 - 36
     * M5x25 - 6
     * M5 nuts - at least 6
 
