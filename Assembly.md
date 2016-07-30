@@ -1,6 +1,6 @@
 # Assembly Notes
 
-## Bottom Hexagon
+## Upper/Lower Hexagon
 
 1. Ream out the 5mm holes on the [side pieces](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/attach-points.stl) with a 7/16" (5.6mm) drill.
     * A M5 screw should slide easily into the holes.
@@ -10,3 +10,4 @@
     * You can use more bolts if desired, but 4-6 per side should be sufficient.
     * If there is a loose fit on the vertex holes or they are stripped, add M5 nuts.
 1. Affix the assembled lower section onto a solid plank of MDF or plywood with 36 wood screws. 
+
