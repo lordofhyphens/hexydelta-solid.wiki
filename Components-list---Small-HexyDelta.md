@@ -8,6 +8,7 @@
     * Wood Screws - at least 48-64
     * M5x20 - 36
     * M5x25 - 6
+    * M5x40 - 3
     * M5 nuts - at least 6
 * Bearings
     * 625zz - 6
