@@ -7,9 +7,9 @@
 * Fasteners
     * Wood Screws - at least 48-64
     * M5x20 - 36
-    * M5x25 - 6
+    * M5x25 - 12
     * M5x40 - 3
-    * M5 nuts - at least 6
+    * M5 nuts - at least 12
 * Bearings
     * 625zz - 6
 * Frame
