@@ -2,6 +2,11 @@
 
 ## Upper/Lower Hexagon
 
+1. Assemble the pulleys and upper vertices.
+    1. Install the bearings into the pulleys. I used a mallet to hammer the first bearing in and get it started, and then inserted a short M5 bolt through both and continued to mallet until flush.
+![pulleys](http://i.imgur.com/TVi6LmS.jpg) 
+    1. Thread a long bolt through the front and slide the pulley on. You do not want to have the bolt sticking into the back channel, but it can rest. You may need to shim and/or use some jam nuts (pictured are tslot preassembly nuts) to fix the bolt's position if it's a loose fit in the hole.
+![finished assembly](http://i.imgur.com/hDr5iUA.jpg)
 1. Ream out the 5mm holes on the [side pieces](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/attach-points.stl) with a 7/16" (5.6mm) drill.
     * A M5 screw should slide easily into the holes.
     * Do not ream the corresponding holes on the [vertices](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/vertex.stl); these should print tightly enough to allow the screw to tap them.
