@@ -14,5 +14,18 @@
 1. Use 24 M5x20 bolts to fix the sides to the bottom vertices as shown in the picture: ![Assembled pieces](http://i.imgur.com/Ax0nAkV.jpg?1)
     * You can use more bolts if desired, but 4-6 per side should be sufficient.
     * If there is a loose fit on the vertex holes or they are stripped, add M5 nuts.
-1. Affix the assembled lower section onto a solid plank of MDF or plywood with 36 wood screws. 
+1. Affix the assembled lower section onto a solid plank of MDF or plywood with 36 wood screws.
+1. Slide the drive pulley onto drive shaft, do not tighten. Orient the flat of the motor shaft so that it is facing up.
+    * If using string, slide the spool onto the drive shaft instead.
+1. Install the motor with 2 M3 screws. and the short arm of a M3 hex key. You can use 2 more if desired, but it is difficult to reach these two screws. ![belt,motor](http://i.imgur.com/JpNEVKj.jpg?1)
 
+1. Place one of the regular shims in the lower-most slot of the shelving track and insert that end into one of the vertices. 
+    * It is helpful to use a mallet and to install the end of the track that has a tighter fit into the bottom section.
+1. Use a M5x20 screw to hold the shim in place after installation.
+1. Repeat above two steps until all 6 are installed.
+1. Place the upper section onto the track sections, slide shims into place. ![upper section](http://i.imgur.com/FSU9HM0.jpg)
+    * The three long shim pieces go into the pulley vertices. 
+1. Apply mallet until the holes line up on all six, and fasten into place with M5x20 screws. 
+
+![slide](http://i.imgur.com/ppdJK0S.jpg)
+![belt,pulley](http://i.imgur.com/JlswAjm.jpg?1)
