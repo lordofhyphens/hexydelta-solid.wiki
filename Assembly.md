@@ -18,6 +18,7 @@
 1. Slide the drive pulley onto drive shaft, do not tighten. Orient the flat of the motor shaft so that it is facing up.
     * If using string, slide the spool onto the drive shaft instead.
 1. Install the motor with 2 M3 screws. and the short arm of a M3 hex key. You can use 2 more if desired, but it is difficult to reach these two screws. ![belt,motor](http://i.imgur.com/JpNEVKj.jpg?1)
+1. Dry-fit the bed to check for clearance, and secure the pulley appropriately so that the belt has room to travel.
 
 1. Place one of the regular shims in the lower-most slot of the shelving track and insert that end into one of the vertices. 
     * It is helpful to use a mallet and to install the end of the track that has a tighter fit into the bottom section.
