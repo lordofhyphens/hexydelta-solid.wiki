@@ -28,5 +28,9 @@
     * The three long shim pieces go into the pulley vertices. 
 1. Apply mallet until the holes line up on all six, and fasten into place with M5x20 screws. 
 
+## Slides
+
+1. Test-fit all of the slide pieces to make sure they move. You may need to use a file to make this work.
+
 ![slide](http://i.imgur.com/ppdJK0S.jpg)
 ![belt,pulley](http://i.imgur.com/JlswAjm.jpg?1)
