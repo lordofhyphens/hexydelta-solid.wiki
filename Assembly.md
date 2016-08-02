@@ -1,4 +1,7 @@
 # Assembly Notes
+## Suggestions
+
+* Because the shelf tracks vary in thickness, test-fit each slide on each track. Pick the best three fits and use those for the travel tracks. This will save time on filing later.
 
 ## Upper/Lower Hexagon
 
