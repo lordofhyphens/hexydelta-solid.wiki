@@ -10,6 +10,8 @@
     * M5x25 - 12
     * M5x40 - 3
     * M5 nuts - at least 12
+    * M3x20 - 18
+    * M3x10 - 6
 * Bearings
     * 625zz - 6
 * Frame
