@@ -26,14 +26,33 @@
 1. Place one of the regular shims in the lower-most slot of the shelving track and insert that end into one of the vertices. 
     * It is helpful to use a mallet and to install the end of the track that has a tighter fit into the bottom section.
 1. Use a M5x20 screw to hold the shim in place after installation.
-1. Repeat above two steps until all 6 are installed.
+1. Repeat above two steps until all 5 are installed.
 1. Place the upper section onto the track sections, slide shims into place. ![upper section](http://i.imgur.com/FSU9HM0.jpg)
     * The three long shim pieces go into the pulley vertices. 
-1. Apply mallet until the holes line up on all six, and fasten into place with M5x20 screws. 
+1. Apply mallet until the holes line up on all five, and fasten into place with M5x20 screws. 
 
 ## Slides
 
-1. Test-fit all of the slide pieces to make sure they move. You may need to use a file to make this work.
+1. Test-fit all of the slide pieces to make sure they move cleanly. You may need to use a file to make this work out for you. ![slide](http://i.imgur.com/ppdJK0S.jpg)
+1. Half-assemble one of the cars around a rail.
+1. Finish assembly.
+1. Carefully thread belt around pulley and down to the car. You want this to be as tight as you can get. 
+1. Fold the belt around onto itself and secure with 2 zipties. 
+    * Make sure one of the zipties is as close to the anchor as you can manage.
 
-![slide](http://i.imgur.com/ppdJK0S.jpg)
+## Effector
+
+1. Assemble the rods with the ends and secure all 6 onto the effector body.
+1. Secure the other end of each rod, in turn to the carriages. ![assembled](http://i.imgur.com/qc3VW8z.jpg)
+
 ![belt,pulley](http://i.imgur.com/JlswAjm.jpg?1)
+
+## Endstops
+
+Each endstop should bolt with M2.5 screws to the "long" shims. You may need to widen the holes with a small hand drill (pin vise). 
+
+## Printbed 
+
+1. Align the heatbed surface with the holes and use 3 wood screws to secure it to the
+1. Ream/drill out the other three holes with a slightly smaller than M3 drill bit and install the retention clips for the glass bed.
+    * If no glass is being used, omit this step.
