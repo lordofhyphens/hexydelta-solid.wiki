@@ -24,10 +24,17 @@
     * [Smoothieboard :)](http://smoothieware.org)
     * [3 small microswitches, with or without arm](https://www.digikey.com/product-detail/en/e-switch/MS0850502F020S1A/EG4542-ND/1628279)
     * [Large microswitch - TF2CHK6SP0010C](https://www.digikey.com/product-detail/en/c-k-components/TF2CHK6SP0010C/CKN10566-ND/5051913)
+    * Appropriate Power supply.
+    * Wire/cabling and connectors. 
+        * My cabling was mainly 18ga 4-conductor cables from the local home improvement store.
+        * My preferred connectors are T&E AMP Mate'n'Lok connectors (3mm pitch)
 
 # Helpful tools
 * Soldering Iron (for heat-setting nuts into plastic)
 * Pin Vise (for making/widening pilot holes). 
+* Hex key set
+* Screwdriver
+* Pliers
 
 # Printed parts
 
