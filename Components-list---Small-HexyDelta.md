@@ -21,7 +21,7 @@
 * Zip ties, 5-6mm width.
 
 * Electronics
-    * Smoothieboard :) 
+    * [Smoothieboard :)](http://smoothieware.org)
     * [3 small microswitches, with or without arm](https://www.digikey.com/product-detail/en/e-switch/MS0850502F020S1A/EG4542-ND/1628279)
     * [Large microswitch - TF2CHK6SP0010C](https://www.digikey.com/product-detail/en/c-k-components/TF2CHK6SP0010C/CKN10566-ND/5051913)
 
