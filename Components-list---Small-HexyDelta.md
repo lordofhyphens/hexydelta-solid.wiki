@@ -18,9 +18,11 @@
     * Shelving Track 
         * http://www.homedepot.com/p/ClosetMaid-ShelfTrack-30-in-x-1-in-White-Track-Bracket-2801/100028761
         * Adjust the dimensions in inc/configuration.scad if you want to use other track designs.
+* Zip ties, 5-6mm width.
 
 # Helpful tools
 * Soldering Iron (for heat-setting nuts into plastic)
+* Pin Vise (for making/widening pilot holes). 
 
 # Printed parts
 
@@ -29,3 +31,11 @@
 * [Shims](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/shim.stl) - 3 of the long shims, 9 of the short shims. 
 * [Slides](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/slide.stl) - 3
 * [Belt pulleys](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/pulley.stl) - 3
+* [Glass Retention Clips](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/retaining_wedge.stl)
+* [J-Head length probe mount](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/jhead_probe.stl)
+    * This is only really useful if using Smoothieboard or a similar electronics system (Azteeg X5) that permits saving the probe results from autocalibration.
+    * If using Marlin, use a probe arrangement compatible with the Mini Kossel.
+* [Smoothieboard mounting plate]()
+* [Effector](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/effector.stl)
+    * This is sized for a groovemount (J-Head or compatible) with a ring-sized push-in PTFE tube coupling. 
+    * [Example](http://e3d-online.com/Mechanical/Bowden/Embedded-Bowden-Couplings-For-Plastic-1.75mm-Filament)
