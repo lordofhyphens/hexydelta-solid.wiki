@@ -58,4 +58,4 @@
 * [Effector](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/effector.stl)
     * This is sized for a groovemount (J-Head or compatible) with a ring-sized push-in PTFE tube coupling. 
     * [Example](http://e3d-online.com/Mechanical/Bowden/Embedded-Bowden-Couplings-For-Plastic-1.75mm-Filament)
-* [Extruder](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/gearhead.stl)
+* [Extruder](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/gearhead.stl) - Gearhead extruder by Trinity Labs ([Thingiverse](http://www.thingiverse.com/thing:35777))
