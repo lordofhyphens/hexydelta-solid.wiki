@@ -54,8 +54,10 @@
 * [J-Head length probe mount](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/jhead_probe.stl)
     * This is only really useful if using Smoothieboard or a similar electronics system (Azteeg X5) that permits saving the probe results from autocalibration.
     * If using Marlin, use a probe arrangement compatible with the Mini Kossel.
-* [Smoothieboard mounting plate]()
+* [Smoothieboard mounting plate](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/smoothiemount.stl)
 * [Effector](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/effector.stl)
     * This is sized for a groovemount (J-Head or compatible) with a ring-sized push-in PTFE tube coupling. 
     * [Example](http://e3d-online.com/Mechanical/Bowden/Embedded-Bowden-Couplings-For-Plastic-1.75mm-Filament)
 * [Extruder](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/gearhead.stl) - Gearhead extruder by Trinity Labs ([Thingiverse](http://www.thingiverse.com/thing:35777))
+* [PTC mounting bracket](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/ptc.stl) for extruder.
+* [Spool holder](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/spool.stl)
