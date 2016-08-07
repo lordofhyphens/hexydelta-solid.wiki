@@ -7,18 +7,22 @@
 * Fasteners
     * Wood Screws - at least 48-64
     * M5x20 - 36
-    * M5x25 - 12
+    * M5x25 - 18
     * M5x40 - 3
-    * M5 nuts - at least 12
+    * M5 nuts - at least 14
     * M3x20 - 18
-    * M3x10 - 6
+    * M3x10 - 10
+    * M4x50 - 2
+    * M4 nuts - 2
 * Bearings
     * 625zz - 6
 * Frame
     * Shelving Track 
         * http://www.homedepot.com/p/ClosetMaid-ShelfTrack-30-in-x-1-in-White-Track-Bracket-2801/100028761
         * Adjust the dimensions in inc/configuration.scad if you want to use other track designs.
-* Zip ties, 5-6mm width.
+* Zip ties
+    * 8", 4-8
+    * 4", at least 20. More for wire management purposes (or spares). 
 
 * Electronics
     * [Smoothieboard :)](http://smoothieware.org)
@@ -28,6 +32,8 @@
     * Wire/cabling and connectors. 
         * My cabling was mainly 18ga 4-conductor cables from the local home improvement store.
         * My preferred connectors are T&E AMP Mate'n'Lok connectors (3mm pitch)
+    * [5:1 gearbox stepper motor](http://www.omc-stepperonline.com/gear-ratio-51-planetary-gearbox-with-nema-17-stepper-motor-17hs130404spg5-p-140.html)
+    * 8mm bore extruder hobbed gear. 
 
 # Helpful tools
 * Soldering Iron (for heat-setting nuts into plastic)
@@ -35,6 +41,7 @@
 * Hex key set
 * Screwdriver
 * Pliers
+* PTFE Dry spray lube
 
 # Printed parts
 
@@ -51,3 +58,4 @@
 * [Effector](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/effector.stl)
     * This is sized for a groovemount (J-Head or compatible) with a ring-sized push-in PTFE tube coupling. 
     * [Example](http://e3d-online.com/Mechanical/Bowden/Embedded-Bowden-Couplings-For-Plastic-1.75mm-Filament)
+* [Extruder](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/gearhead.stl)
