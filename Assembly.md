@@ -103,4 +103,11 @@ Each endstop should bolt with M2.5 screws to the "long" shims. You may need to w
     1. Slowly bring the nozzle down to the bed until a sheet of paper barely catches the nozzle when slid between it and the bed at (0,0). 
     1. Run M306 Z0
     1. Save the configuration with M500.
-    1. Finish any other assembly/filament loading steps. 
+1. If you are using a less-capable firmware such as Marlin that does not permit saving probe results:
+    1. Print and install the Mini kossel probing arrangement. 
+    1. Consult another guide for configuring Marlin appropriately for a linear delta.
+    1. When you have a good, working configuration, submit a pull request so it can be added ;) 
+1. If you're using a Replicape:
+    1. Figure out if Replicape permits saving probe/calibration. If it does, consult that documentation and prefer the workflow given for Smoothieboard. Otherwise, use the workflow given for Marlin.
+    1. Submit a pull request with a working configuration so it can be available for other's use ;)
+1. Finish any other assembly/filament loading steps.
