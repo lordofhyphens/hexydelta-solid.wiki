@@ -56,3 +56,51 @@ Each endstop should bolt with M2.5 screws to the "long" shims. You may need to w
 1. Align the heatbed surface with the holes and use 3 wood screws to secure it to the
 1. Ream/drill out the other three holes with a slightly smaller than M3 drill bit and install the retention clips for the glass bed.
     * If no glass is being used, omit this step.
+    * You may use #6-32x5/8" machine screws instead, these will self-tap into the aluminum bed and seem to 
+      provide better grip.
+
+## Extruder
+1. Use 4 small zipties to create small loops around the 4 holes on the back of the extruder body.
+1. Use 4 larger zipties to bind the extruder body about 40-50% up the length of the machine to one of the support towers as pictured. 
+    * Aim to thread the larger ties through the bottom of one of the slots and the top of another, such that tightening the large ties will hold the extruder stable. 
+![mounted extruder](http://i.imgur.com/ztaQAz7.jpg)
+1. Install hobbed gear onto motor shaft.
+1. Install motor into extruder body.
+1. Assemble and install idler. 
+1. Install the PTC (push-to-connect) fitting into the [ptc groovemount adapter](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/ptc.stl). 
+1. Use 2 M5x20 bolts to attach the ptc groovemount adapter
+1. Below the extruder body, install the spool holder. The tabs should line up with the shelving track, 
+   and the "tab" at the far end of the holder should be facing up.
+
+## Electronics
+
+1. Connect the endstops and motors in the following order: X->Y->Z, counter-clockwise.
+    * It helps to label the tower/cars/cables with a permanent marker to keep things straight. 
+    * It is critical that the endstop and motor connected to an axis are indeed on that axis, 
+      or else you will (probably) break something!
+
+## Initial setup
+1. Test-fit the slides repeatedly during assembly, use generous amounts of lubricating spray. 
+    * Too loose is as bad as too tight. 
+    * Too tight and the belt will slip on the pulley, too lose and lash is introduced into the system.
+1. If using Smoothieboard or compatible electronics (or something else similarly advanced):
+    1. Install the [probe](https://github.com/lordofhyphens/hexydelta-solid/blob/master/STL/jhead_probe.stl) onto the effector (in place of the hotend). Connect it to the appropriate place on the board.
+        * Use the XMin endstop position for the probe if the [provided configuration](https://github.com/lordofhyphens/hexydelta-solid/blob/master/configs/smoothieware.smoothieboard.config) is used.
+        * Use or resize the probe to approximate your hotend's length. 
+            * The jhead probe was sized for a [J-Head Mk V-BV](https://www.hotends.com/index.php?route=product/product&product_id=88).
+            * E3D clones can probably use the E3D probe. 
+    1. Configure delta-calibration and delta-grid.
+    1. Make sure that gamma_max is set appropriately. It is better to have it be too short than too long.
+    1. Run G32.
+        * Watch for any warnings and test the fit of the slides if you run into problems.
+        * If the probe switching to its slow movement too early, increase gamma_max.
+    1. Save the configuration with M500.
+    1. Run G31.
+    1. Save the grid with M374
+    1. Remove the probe.
+    1. Install hotend.
+    1. Run G28.
+    1. Slowly bring the nozzle down to the bed until a sheet of paper barely catches the nozzle when slid between it and the bed at (0,0). 
+    1. Run M306 Z0
+    1. Save the configuration with M500.
+    1. Finish any other assembly/filament loading steps. 
