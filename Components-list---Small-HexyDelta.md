@@ -41,6 +41,10 @@
         * My preferred connectors are T&E AMP Mate'n'Lok connectors (3mm pitch)
     * [5:1 gearbox stepper motor](http://www.omc-stepperonline.com/gear-ratio-51-planetary-gearbox-with-nema-17-stepper-motor-17hs130404spg5-p-140.html)
     * 8mm bore extruder hobbed gear. 
+* Mechanical
+    * 3 NEMA17 stepper motors, around 1.5A per phase @ 1-5V, at least 62oz.in (0.44Nm, 4.5kg.cm) torque.
+    * 3 16T GT2 pulleys.
+    * Sufficient GT2 belt for the tower height, subtract 30-50mm from the tower height and multiply by 2.
 
 # Helpful tools
 * Soldering Iron (for heat-setting nuts into plastic)
