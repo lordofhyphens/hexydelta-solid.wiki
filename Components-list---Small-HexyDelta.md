@@ -14,6 +14,13 @@
     * M3x10 - 10
     * M4x50 - 2
     * M4 nuts - 2
+    * #6-32x5/8" machine screws - 6
+        * Note: I have found these to be perfect to self-tap into the effector's mounting holes and to be ideal for 
+          self-tapping into the heatbed plate linked above. M3x20 can be subsituted for the effector (with matching
+          M3 nuts).
+    * #4x3/8" wood screws - 3
+        * Note: These are for securing the headbed plate to the side walls. M3 or M3.5 should be sufficient 
+          as well. M4 is too big to fit through the holes. 
 * Bearings
     * 625zz - 6
 * Frame
