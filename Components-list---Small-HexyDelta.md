@@ -48,11 +48,12 @@
 
 # Helpful tools
 * Soldering Iron (for heat-setting nuts into plastic)
-* Pin Vise (for making/widening pilot holes). 
+* Pin Vise (for making/widening pilot holes)
 * Hex key set
 * Screwdriver
 * Pliers
 * PTFE Dry spray lube
+* [Crimping tool](http://www.hobbyking.com/hobbyking/store/__13446__HobbyKing_JST_SH_Connector_Crimping_Tool.html)
 
 # Printed parts
 
