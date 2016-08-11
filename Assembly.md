@@ -1,3 +1,14 @@
+# Contents
+* [Upper/Lower Hexagon](#upperlower-hexagon)
+* [Slides](#slides)
+* [Installing the Effector](#effector)
+* [Electronics](#electronics)
+    * [Endstops](#endstops)
+* [Extruder](#extruder)
+* [Printbed](#printbed)
+
+***
+
 # Assembly Notes
 ## Suggestions
 
@@ -36,9 +47,12 @@
 1. Test-fit all of the slide pieces to make sure they move cleanly. You may need to use a file to make this work out for you. ![slide](http://i.imgur.com/ppdJK0S.jpg)
 1. Half-assemble one of the cars around a rail.
 1. Finish assembly.
-1. Carefully thread belt around pulley and down to the car. You want this to be as tight as you can get. 
-1. Fold the belt around onto itself and secure with 2 zipties. 
+1. Carefully thread belt around pulley and down to the car. You want this to be as tight as you can get.
+    * Any slack here will generally translate into backlash, which complicates (read: makes inaccurate) all of the probing.
+1. Fold the belt around onto itself and secure with 2-3 zipties. 
     * Make sure one of the zipties is as close to the anchor as you can manage.
+    * Alternate the position of the "buckle" from the first to the second tie to get it as close to possible as the first.
+    * The third tie should go further up. 
 
 ## Effector
 
