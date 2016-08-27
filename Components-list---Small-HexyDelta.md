@@ -6,7 +6,7 @@
     * https://www.amazon.com/gp/product/B00JNMC3K6
         * The ball ends were a bit loose in their sockets.
     * https://www.amazon.com/gp/product/B01HIR58E0 
-        * These seem to be stiffer in the joint.s
+        * These seem to be stiffer in the joints, at least the ones I got. Recommended.
 * Fasteners
     * Wood Screws - at least 48-64
     * M5x20 - 36
